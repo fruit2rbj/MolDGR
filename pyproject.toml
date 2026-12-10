@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moldgr"
+version = "0.1.0"
+description = "Public data-preparation utilities for MolDGR"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "scikit-learn==1.5.2",
+]
+
+[project.scripts]
+moldgr = "moldgr.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["moldgr"]
+
+[tool.setuptools.package-data]
+moldgr = ["data/*.json", "data/*.npy"]
