@@ -1,0 +1,17 @@
+torch==2.4.1
+torchvision==0.19.1
+torch-geometric==2.6.1
+pytorch-lightning==2.5.0.post0
+torchmetrics==0.10.2
+timm==0.9.8
+peft==0.17.1
+transformers==4.49.0
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==19.0.1
+scipy==1.15.2
+scikit-learn==1.5.2
+threadpoolctl==3.6.0
+pillow==11.1.0
+einops==0.8.1
+tqdm==4.67.1

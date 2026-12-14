@@ -1,5 +1,6 @@
 {
   "dataset": "pcw",
+  "seed": 2020,
   "folds": [
     {
       "fold": 0,
@@ -341,5 +342,76 @@
     "SLC8A1",
     "HTRA1"
   ],
-  "panel_sha256": "ba24d581b210694f90efcf1b1262290d5ed9fddec3ed838be50dcecca19d9226"
+  "panel_sha256": "ba24d581b210694f90efcf1b1262290d5ed9fddec3ed838be50dcecca19d9226",
+  "uni_sha256": "56ef09b44a25dc5c7eedc55551b3d47bcd17659a7a33837cf9abc9ec4e2ffb40",
+  "training": {
+    "max_epochs": 200,
+    "patience": 20,
+    "min_delta": 0.0,
+    "mode": "max",
+    "monitor": "heldout_pcc250",
+    "learning_rate": 0.0001,
+    "all_parameter_groups_lr": 0.0001,
+    "batch_size": 8,
+    "validation_batch_size": 1,
+    "accumulate_grad_batches": 4,
+    "gradient_clip_val": 1.0,
+    "precision": "16-mixed",
+    "num_workers": 1,
+    "optimizer": "AdamW",
+    "scheduler": "StepLR(step_size=25,gamma=0.6)",
+    "heldout_used_for_selection": true,
+    "smoothing_train": true,
+    "smoothing_heldout": true,
+    "shuffle": true,
+    "drop_last": false,
+    "deterministic_algorithms": true
+  },
+  "version": "pcw-rank4-no-patch-loss",
+  "model": {
+    "num_genes": 250,
+    "emb_dim": 512,
+    "depth1": 1,
+    "num_heads1": 8,
+    "mlp_ratio1": 1,
+    "dropout1": 0.5,
+    "res_neighbor": [
+      5,
+      5
+    ],
+    "learning_rate": 0.0001,
+    "temperature1": 0.5,
+    "temperature2": 0.05,
+    "loss_ratio1": 1.0,
+    "loss_ratio2": 0.05,
+    "target_genes": [
+      "FASN",
+      "GNAS"
+    ],
+    "tau": 0.07,
+    "graph_drop_edge": 0.1,
+    "graph_num_heads": 8,
+    "aux_loss_weight": 0.5,
+    "graph_cl_weight": 0.0,
+    "exp_cl_weight": 0.5,
+    "exp_recon_weight": 0.0,
+    "gnn_lr_mult": 1.0,
+    "weight_decay": 0.0001,
+    "scheduler_step_size": 25,
+    "scheduler_gamma": 0.6,
+    "lora_rank": 4,
+    "lora_alpha": 32,
+    "lora_dropout": 0.1,
+    "st_dropout": 0.1
+  },
+  "graph": {
+    "semantic_clusters": 10,
+    "spatial_clusters": 8,
+    "semantic_knn_k": 20,
+    "spatial_knn_k": 8
+  },
+  "canonical_initialization": {
+    "rank": 16,
+    "tensor_sha256": "ae590c5b4adffd3b17676d7c8196fa46ba741ee0bcceaa123e20132bbc3630a6"
+  }
 }

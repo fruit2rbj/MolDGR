@@ -1,0 +1,37 @@
+{
+  "experiment": "pcw_lora_rank_4_8_16_32_M10_loss4_seed2020_5011_v1",
+  "frozen_sha256": {
+    "frozen/asset_paths.py": "720c7f6827e43b32180ae44549a06852571a2b6ee71720556c3a0d2cfce9876c",
+    "frozen/build_graph.py": "abbb1db29ca3a791c515c40dcbdb00f63c1b88510573f15905a6d3e9671e40a7",
+    "frozen/e11.py": "5f667bb5ec2f5ad2a77b995ed87cda72f28b43641aaf218f6e6072863ec58532",
+    "frozen/e11_inputs.py": "84448c29a15226a9e3e7adccbe19700e7555aace08c33616f2b533b6e0a1399a",
+    "frozen/models/UNILORACLDulGAT_ST_originalCL.py": "78d39cd6fa6737aa1225bfd60e4f418e361dc80db147536351c96c0f1d4a63c0",
+    "frozen/models/__init__.py": "094eb771158726c6b2f05437a4f93632e7942196e50d2215d4d8f887efcc29fc",
+    "frozen/models/module.py": "25f5031790af3f3d7856e23f01b5fdd48edf51ee5b5014584b195aaab7425506",
+    "implementation/metric_helpers.py": "d66e0fc84a276c45b9ab7801d1b03cf453734dac750dc15409d494ed4c218382",
+    "implementation/report.py": "9838e00852096e43819060c7e525b68e8d64ff61b407ee27c12ecd80c0a8ea46",
+    "implementation/run.py": "ecaa045f0c5b3ebaf19e4858690cc8234a3459535c3dfb6217e61cc4a92ce151",
+    "reference/report_run.py": "b6981a55df6e2ac44d3fbac28c898fdd365d76f12d1cac03fc35c0819804f3bd"
+  },
+  "recorded_graph_sha256": {
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_5_graph.pt": "cd54f5c2f21ac5f4a8672bce10d9d81e00c84ed93e666a0de668d674744bbb66",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_9PCW_4_graph.pt": "8fe8bdde81d8529a55303510edc0a109769e9585a92d8defb2dfdd40b1cde89e",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_6_graph.pt": "66d5908a61de7503393a657dc2417b8fe7d2f62f84b6ca9db8bdf4a836da3e95",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_2_graph.pt": "1ee251a11faabc805dbf55e00aba26036f7535871643ce1db72535faa6dfa09b",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_9PCW_3_graph.pt": "451661cf525fbeca9c452ef5d715a661926930e6b57e84ceccbcc2ce2829ff30",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_4.5-5PCW_3_graph.pt": "b653dd15fdc5de8dcd2b1b68bd2f8ca039bea91a5e64eeafa4ac67d68c4fafdd",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_8_graph.pt": "bcc6037389d2dfc0228185987e7c4aa7f27d4d348b860e9ee882e9c26773a45f",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_1_graph.pt": "60d743bb70f8107dac00d559951d0acd31a885eb4a56b1125ee28fa38d07c3b5",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_4.5-5PCW_1_graph.pt": "112a1328ec545dc9ea0121905af84c78a124100a5a28a27545bb04a45f253059",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_9PCW_1_graph.pt": "a1147b74b6324d087b9cbd445727a5171c16c031c6638d7a6088ecda1338be86",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_4.5-5PCW_4_graph.pt": "5de1715502ab221b2a6b07437ff593424a246c046f6ef2a645664a90ed2915aa",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_9PCW_6_graph.pt": "4e16761fc5d0b973cdaf3ee92f6f17ac3c639591b1387169c9beb481664a1432",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_4.5-5PCW_2_graph.pt": "4ccb05c02e1cbd0c201bcde892c334cb4b0a53202ed8fc646203869eec7371b7",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_9_graph.pt": "3f8b217f9b97dba810b08157f50d7a63dcbd4d5425f0dace0c60195836bde4e3",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_7_graph.pt": "687b26ba09958dec9feec5372ba52cd4b0a34569a4925e6a0fa08a2c3be5eb65",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_9PCW_2_graph.pt": "08498e9cbf31d70a2d2f491cfa892aad24d095099955f1ed76284bfa36e7a7b6",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_3_graph.pt": "7c3482659a4b7eb8d19ff8d1d54ced1d01069c2f7c6335e984649f3ba61b0418",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_9PCW_5_graph.pt": "b2c3f9d0fe7b73e42f293d1391082fad61f11b9dc8418469a9b6bcfa53028c36",
+    "Human_Heart_Asp_12122019_ST_ST_Sample_6.5PCW_4_graph.pt": "7737afa31332f898a00eec8abb12e92d34b88aded962189bd2d75463fefe44a1"
+  }
+}

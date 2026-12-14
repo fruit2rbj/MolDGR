@@ -17,16 +17,6 @@ pcw-data/
 *.bin
 *.npz
 *.npy
-!moldgr/data/pcw_genes.npy
+!config/*/genes.npy
 .env
 .env.*
-
-# Core implementation is kept outside this public release.
-moldgr/model.py
-moldgr/layers.py
-moldgr/graphs.py
-moldgr/training.py
-moldgr/evaluate.py
-moldgr/data/pcw_rank4.json
-moldgr/data/source_hashes.json
-tests/test_alignment.py
