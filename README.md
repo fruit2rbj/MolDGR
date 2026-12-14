@@ -2,7 +2,9 @@
 
 **Molecularly Regularized Dual-Graph Learning for Spatial Transcriptomics Prediction from Histopathology Images**
 
-MolDGR predicts spot-level gene expression from H&E images and spatial coordinates. This release provides data-preparation utilities; core model, graph, training, inference, and evaluation implementations are not included.
+> **Note:** Core training and evaluation code will be uploaded upon publication of the paper.
+
+MolDGR predicts spot-level gene expression from H&E images and spatial coordinates. 
 
 ## Method
 
