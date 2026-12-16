@@ -59,7 +59,7 @@ MolDGR/
 ### Datasets
 
 | Dataset | Profile | Held-out folds | Sections | Spots | 
-| --- | --- | ---: | ---: | ---: | ---: | --- |
+| --- | --- | ---: | ---: | ---: |
 | Her2ST | [her2st](config/her2st/profile.json) | 8 | 36 | 13,620 | 
 | ST-Net | [stnet](config/stnet/profile.json) | 8 | 68 | 30,627 | 
 | SCC | [scc](config/scc/profile.json) | 4 | 12 | 8,671 | 16 | 
