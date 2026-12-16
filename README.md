@@ -16,7 +16,7 @@ MolDGR predicts expression for 250 genes at each tissue spot. A LoRA-adapted UNI
 
 - Python 3.11, PyTorch 2.4.1, torchvision 0.19.1 and PyTorch Lightning 2.5.0.post0.
 - CUDA 12.1 for GPU inference, or use `--device cpu` for CPU inference.
-- Original [UNI](https://huggingface.co/MahmoodLab/UNI) ViT-L/16 weights (`pytorch_model.bin`). The selected profile specifies the expected SHA-256.
+- Original [UNI](https://huggingface.co/MahmoodLab/UNI) ViT-L/16 weights (`pytorch_model.bin`). 
 - The `vips` command-line tools for cropping patches from whole-section images.
 
 ## Installation
@@ -58,12 +58,12 @@ MolDGR/
 
 ### Datasets
 
-| Dataset | Profile | Held-out folds | Sections | Spots | 
-| --- | --- | ---: | ---: | ---: |
-| Her2ST | [her2st](config/her2st/profile.json) | 8 | 36 | 13,620 | 
-| ST-Net | [stnet](config/stnet/profile.json) | 8 | 68 | 30,627 | 
-| SCC | [scc](config/scc/profile.json) | 4 | 12 | 8,671 | 16 | 
-| PCW | [pcw](config/pcw/profile.json) | 3 | 19 | 3,052 | 4 |
+| Dataset | Profile | Held-out folds | Sections | 
+| --- | --- | ---: | ---: | 
+| Her2ST | [her2st](config/her2st/profile.json) | 8 | 36 | 
+| ST-Net | [stnet](config/stnet/profile.json) | 8 | 68 | 
+| SCC | [scc](config/scc/profile.json) | 4 | 12 |
+| PCW | [pcw](config/pcw/profile.json) | 3 | 19 | 
 
 The three cancer datasets use patient-grouped folds. PCW holds out one developmental stage per fold. Set these variables once in Bash. Replace the paths with your dataset root and UNI checkpoint.
 
