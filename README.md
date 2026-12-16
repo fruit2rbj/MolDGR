@@ -58,12 +58,12 @@ MolDGR/
 
 ### Datasets
 
-| Dataset | Profile | Held-out folds | Sections | Spots | LoRA rank | Checkpoint monitor |
+| Dataset | Profile | Held-out folds | Sections | Spots | 
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Her2ST | [her2st](config/her2st/profile.json) | 8 | 36 | 13,620 | 16 | Pooled PCC-50 |
-| ST-Net | [stnet](config/stnet/profile.json) | 8 | 68 | 30,627 | 16 | Pooled PCC-50 |
-| SCC | [scc](config/scc/profile.json) | 4 | 12 | 8,671 | 16 | Pooled PCC-50 |
-| PCW | [pcw](config/pcw/profile.json) | 3 | 19 | 3,052 | 4 | Pooled PCC-250 |
+| Her2ST | [her2st](config/her2st/profile.json) | 8 | 36 | 13,620 | 
+| ST-Net | [stnet](config/stnet/profile.json) | 8 | 68 | 30,627 | 
+| SCC | [scc](config/scc/profile.json) | 4 | 12 | 8,671 | 16 | 
+| PCW | [pcw](config/pcw/profile.json) | 3 | 19 | 3,052 | 4 |
 
 The three cancer datasets use patient-grouped folds. PCW holds out one developmental stage per fold. Set these variables once in Bash. Replace the paths with your dataset root and UNI checkpoint.
 
