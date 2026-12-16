@@ -123,7 +123,7 @@ The `training` block documents the settings used for each dataset. The `folds` f
 | Batch size | 8 for training, 1 for validation |
 | Gradient accumulation / clipping | 4 batches / 1.0 |
 | Precision | `16-mixed` |
-| Maximum epochs / patience | 200 / 20 |
+| Maximum epochs  | 200 |
 
 The dataset table lists the checkpoint selection criterion for each profile.
 
